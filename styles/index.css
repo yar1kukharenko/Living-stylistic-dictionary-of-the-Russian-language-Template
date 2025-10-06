@@ -1,0 +1,291 @@
+.content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.sidebar {
+    width: 100%;
+    background-color: white;
+    border-bottom: 4px solid #d39b66;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.sidebarTitle {
+    font-family: "Inter", Helvetica;
+    font-weight: normal;
+    color: black;
+    font-size: 1.125rem;
+    line-height: 21px;
+    margin-bottom: 1rem;
+}
+
+.sidebarItems {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    list-style-type: disc;
+    padding-left: 15px;
+}
+
+.sidebarItem {
+    font-family: "Inter", Helvetica;
+    font-weight: normal;
+    color: black;
+    font-size: 0.875rem;
+    line-height: normal;
+    cursor: pointer;
+}
+
+.sidebarItem:hover {
+    text-decoration: underline;
+}
+
+.main {
+    flex: 1;
+    padding: 2rem 1rem;
+    position: relative;
+}
+
+.mainContent {
+    max-width: 100%;
+}
+
+.title {
+    font-family: "Inter", Helvetica;
+    font-weight: bold;
+    color: #533a33;
+    font-size: 1.5rem;
+    line-height: normal;
+    margin-bottom: 1rem;
+}
+
+.line {
+    width: 100%;
+    max-width: 550px;
+    height: 7px;
+    margin-bottom: 2rem;
+}
+
+.textareaWrapper {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.textarea {
+    width: 100%;
+    max-width: 100%;
+    height: 250px;
+    background-color: white;
+    border-radius: 28px;
+    border: 4px solid #6e462b;
+    resize: none;
+    padding: 1.5rem;
+    font-family: "Inter", Helvetica;
+    font-weight: bold;
+    color: #ccbfbf;
+    font-size: 1rem;
+}
+
+.textarea::placeholder {
+    color: #ccbfbf;
+}
+
+.saveButton {
+    width: 100%;
+    height: 45px;
+    background-color: #d39b66;
+    border: none;
+    border-radius: 38px;
+    font-family: "Inter", Helvetica;
+    font-weight: normal;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.saveButton:hover {
+    background-color: #c88a55;
+}
+
+.archiveCard {
+    width: 100%;
+    margin-top: 2rem;
+    height: 90px;
+    background-color: #d39b66;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+    text-decoration: none;
+}
+
+.archiveCard:hover {
+    background-color: #c88a55;
+}
+
+.archiveCardDesktop {
+    display: none;
+}
+
+.archiveTitle {
+    font-family: "Inter", Helvetica;
+    font-weight: bold;
+    color: white;
+    font-size: 1.25rem;
+    line-height: normal;
+}
+
+.archiveIcon {
+    width: 2rem;
+    height: 1.5rem;
+    color: white;
+}
+
+@media (min-width: 640px) {
+    .sidebar {
+        padding: 1.5rem 1rem;
+    }
+
+    .sidebarTitle {
+        font-size: 1.25rem;
+    }
+
+    .main {
+        padding: 3rem 2rem;
+    }
+
+    .title {
+        font-size: 1.875rem;
+    }
+
+    .line {
+        margin-bottom: 3rem;
+    }
+
+    .textarea {
+        height: 300px;
+        border-radius: 40px;
+        border-width: 5px;
+        padding: 2rem;
+        font-size: 1.125rem;
+    }
+
+    .textareaWrapper {
+        margin-bottom: 2rem;
+    }
+
+    .saveButton {
+        width: 136px;
+        height: 50px;
+        font-size: 1.125rem;
+    }
+
+    .archiveCard {
+        height: 106px;
+        border-radius: 26px;
+        padding: 0 33px;
+    }
+
+    .archiveTitle {
+        font-size: 1.5rem;
+    }
+
+    .archiveIcon {
+        width: 2.75rem;
+        height: 1.8125rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .content {
+        flex-direction: row;
+    }
+
+    .sidebar {
+        width: 260px;
+        border-bottom: none;
+        border-right: 14px solid #d39b66;
+    }
+
+    .main {
+        padding: 84px 51px;
+    }
+
+    .mainContent {
+        max-width: 800px;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+
+    .line {
+        margin-bottom: 73px;
+    }
+
+    .textarea {
+        max-width: 778px;
+        height: 331px;
+        border-radius: 56px;
+        border-width: 7px;
+        padding: 47px;
+        font-size: 1.25rem;
+    }
+
+    .textareaWrapper {
+        margin-bottom: 30px;
+    }
+
+    .saveButton {
+        margin-left: 71px;
+    }
+
+    .archiveTitle {
+        font-size: 2rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    .archiveCard {
+        display: none;
+    }
+
+    .archiveCardDesktop {
+        display: flex;
+        position: absolute;
+        top: 80px;
+        right: 51px;
+        width: 369px;
+        height: 106px;
+        background-color: #d39b66;
+        border-radius: 26px;
+        border: none;
+        cursor: pointer;
+        transition: background-color 0.2s;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 33px;
+        text-decoration: none;
+    }
+
+    .archiveCardDesktop:hover {
+        background-color: #c88a55;
+    }
+
+    .archiveTitle {
+        font-size: 2rem;
+    }
+
+    .archiveIcon {
+        width: 2.75rem;
+        height: 1.8125rem;
+    }
+}
