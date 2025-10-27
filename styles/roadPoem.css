@@ -1,8 +1,5 @@
 .main-content {
-  padding-top: 116px;
-  padding-left: 46px;
-  padding-right: 46px;
-  padding-bottom: 180px;
+  padding: 0.75rem 1rem 1.5rem;
 }
 
 .back-button {
@@ -18,6 +15,11 @@
   padding: 0;
 }
 
+.back-button img {
+  width: 28px;
+  height: 100%;
+}
+
 .back-arrow {
   width: 18px;
   height: 7px;
@@ -26,32 +28,33 @@
 
 .content-section {
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
   align-items: flex-start;
-  margin-bottom: 80px;
+  margin-bottom: 3rem;
   position: relative;
-  min-height: 500px;
+  min-height: auto;
 }
 
 .left-section {
   flex: 1;
-  max-width: 550px;
-  z-index: 2;
+  width: 100%;
+  max-width: 100%;
 }
 
 .main-title {
   font-family: "Inter", Helvetica;
   font-weight: 600;
   color: #3d2b22;
-  font-size: 36px;
+  font-size: 1.5rem;
   line-height: 1.4;
-  margin-bottom: 80px;
+  margin-bottom: 2rem;
 }
 
 .poem-nav {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 1.5rem;
 }
 
 .poem-button {
@@ -64,13 +67,14 @@
   border: none;
   cursor: pointer;
   text-align: left;
+  text-decoration: none;
+  color: inherit;
 }
 
 .poem-title {
-  font-family: "Inter", Helvetica;
   font-weight: 400;
   color: #1a1a1a;
-  font-size: 32px;
+  font-size: 1.25rem;
   line-height: normal;
 }
 
@@ -86,44 +90,30 @@
 }
 
 .right-section {
-  position: absolute;
-  right: 0;
-  top: -40px;
-  width: 900px;
-  height: 600px;
-  z-index: 1;
+  width: 100%;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
 }
 
 .main-image {
-  position: absolute;
+  position: relative;
   width: 100%;
-  height: 100%;
+  height: auto;
   object-fit: contain;
+  object-position: center;
   top: 0;
   right: 0;
 }
 
-.authors-button {
-  position: absolute;
-  top: -30px;
-  right: 20px;
-  height: auto;
-  padding: 0;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  z-index: 10;
-}
-
-.authors-text {
-  font-family: "Inter", Helvetica;
+.authors-link {
   font-weight: 400;
-  color: #3d2b22;
-  font-size: 20px;
+  font-size: 1rem;
   line-height: normal;
+  color: #6e462b;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
 }
 
 .authors-arrow {
@@ -132,26 +122,27 @@
 }
 
 .bottom-buttons {
-  display: flex;
-  gap: 40px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
   justify-content: flex-start;
   padding-left: 0;
 }
 
 .bottom-button {
-  width: 280px;
-  height: 140px;
+  width: 100%;
+  min-height: 100px;
   background-color: #c8996d;
-  border-radius: 32px;
+  border-radius: 20px;
   font-family: "Inter", Helvetica;
   font-weight: 400;
   color: white;
-  font-size: 20px;
+  font-size: 1rem;
   line-height: 1.3;
   white-space: normal;
   border: none;
   cursor: pointer;
-  padding: 24px;
+  padding: 1.5rem;
   text-align: left;
   display: flex;
   align-items: center;
@@ -159,4 +150,138 @@
 
 .bottom-button:hover {
   background-color: #b88a5f;
+}
+
+/* Responsive styles */
+@media (min-width: 640px) {
+  .main-content {
+    padding: 1rem 1.5rem 2rem;
+  }
+
+  .main-title {
+    font-size: 1.875rem;
+    margin-bottom: 3rem;
+  }
+
+  .poem-title {
+    font-size: 1.5rem;
+  }
+
+  .poem-nav {
+    gap: 2rem;
+  }
+
+  .authors-link {
+    font-size: 1.125rem;
+  }
+
+  .bottom-buttons {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .bottom-button {
+    min-height: 120px;
+    font-size: 1.125rem;
+    border-radius: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main-content {
+    padding: 1.5rem 3rem 2.5rem;
+  }
+
+  .content-section {
+    flex-direction: row;
+    margin-bottom: 5rem;
+    min-height: 500px;
+  }
+
+  .left-section {
+    max-width: 550px;
+  }
+
+  .right-section {
+    position: absolute;
+    right: 0;
+    top: -40px;
+    width: 50%;
+    height: 600px;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .main-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-position: right;
+  }
+
+  .main-title {
+    font-size: 2.25rem;
+    margin-bottom: 5rem;
+  }
+
+  .poem-title {
+    font-size: 2rem;
+  }
+
+  .poem-nav {
+    gap: 2rem;
+  }
+
+  .authors-link {
+    position: absolute;
+    top: -30px;
+    right: 20px;
+    font-size: 1.25rem;
+    z-index: 10;
+  }
+
+  .bottom-buttons {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .bottom-button {
+    min-height: 140px;
+    font-size: 1.125rem;
+    border-radius: 32px;
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .main-content {
+    padding: 2rem 3.5rem 3.5rem;
+  }
+
+  .left-section {
+    max-width: 700px;
+  }
+
+  .right-section {
+    width: 60%;
+  }
+
+  .bottom-buttons {
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .main-content {
+    padding: 3.5rem 3.5rem 5.5rem;
+  }
+
+  .left-section {
+    max-width: 850px;
+  }
+
+  .right-section {
+    width: 900px;
+    height: 600px;
+  }
 }
