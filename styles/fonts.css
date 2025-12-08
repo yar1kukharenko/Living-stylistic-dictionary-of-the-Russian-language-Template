@@ -1,0 +1,128 @@
+@font-face {
+    font-family: "Novelist";
+    src: url("../fonts/Novelist/Novelist.eot");
+    src: url("../fonts/Novelist/Novelist.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/Novelist/Novelist.woff2") format("woff2"),
+    url("../fonts/Novelist/Novelist.woff") format("woff"),
+    url("../fonts/Novelist/Novelist.ttf") format("truetype"),
+    url("../fonts/Novelist/Novelist.svg#Novelist") format("svg");
+}
+
+
+@font-face {
+    font-family: 'OctavaC';
+    src: url('../fonts/Octava/OctavaC-Italic.eot');
+    src: local('OctavaC Italic'), local('OctavaC-Italic'),
+    url('../fonts/Octava/OctavaC-Italic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaC-Italic.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaC-Italic.woff') format('woff'),
+    url('../fonts/Octava/OctavaC-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OctavaOSC';
+    src: url('../fonts/Octava/OctavaOSC.eot');
+    src: local('OctavaOSC'),
+    url('../fonts/Octava/OctavaOSC.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaOSC.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaOSC.woff') format('woff'),
+    url('../fonts/Octava/OctavaOSC.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OctavaOSC';
+    src: url('../fonts/Octava/OctavaOSC-Italic.eot');
+    src: local('OctavaOSC Italic'), local('OctavaOSC-Italic'),
+    url('../fonts/Octava/OctavaOSC-Italic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaOSC-Italic.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaOSC-Italic.woff') format('woff'),
+    url('../fonts/Octava/OctavaOSC-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OctavaC';
+    src: url('../fonts/Octava/OctavaC-BoldItalic.eot');
+    src: local('OctavaC Bold Italic'), local('OctavaC-BoldItalic'),
+    url('../fonts/Octava/OctavaC-BoldItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaC-BoldItalic.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaC-BoldItalic.woff') format('woff'),
+    url('../fonts/Octava/OctavaC-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OctavaOSC';
+    src: url('../fonts/Octava/OctavaOSC-BoldItalic.eot');
+    src: local('OctavaOSC Bold Italic'), local('OctavaOSC-BoldItalic'),
+    url('../fonts/Octava/OctavaOSC-BoldItalic.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaOSC-BoldItalic.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaOSC-BoldItalic.woff') format('woff'),
+    url('../fonts/Octava/OctavaOSC-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OctavaC';
+    src: url('../fonts/Octava/OctavaC.eot');
+    src: local('OctavaC'),
+    url('../fonts/Octava/OctavaC.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaC.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaC.woff') format('woff'),
+    url('../fonts/Octava/OctavaC.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OctavaC';
+    src: url('../fonts/Octava/OctavaC-Bold.eot');
+    src: local('OctavaC Bold'), local('OctavaC-Bold'),
+    url('../fonts/Octava/OctavaC-Bold.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaC-Bold.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaC-Bold.woff') format('woff'),
+    url('../fonts/Octava/OctavaC-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OctavaOSC';
+    src: url('../fonts/Octava/OctavaOSC-Bold.eot');
+    src: local('PT Octava Bold Old Style Figures Cyrillic'), local('OctavaOSC-Bold'),
+    url('../fonts/Octava/OctavaOSC-Bold.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaOSC-Bold.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaOSC-Bold.woff') format('woff'),
+    url('../fonts/Octava/OctavaOSC-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'OctavaSCC';
+    src: url('../fonts/Octava/OctavaSCC.eot');
+    src: local('OctavaSCC'),
+    url('../fonts/Octava/OctavaSCC.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Octava/OctavaSCC.woff2') format('woff2'),
+    url('../fonts/Octava/OctavaSCC.woff') format('woff'),
+    url('../fonts/Octava/OctavaSCC.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

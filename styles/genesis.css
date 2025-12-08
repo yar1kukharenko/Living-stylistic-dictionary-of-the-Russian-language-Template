@@ -1,144 +1,134 @@
-
 .genesis-content {
-    flex: 1;
-    padding: 1rem;
-    display: flex;
-    flex-direction: column;
-    background: url("../img/genesis_background.svg") no-repeat;
-    background-size: min(1200px, 100%);
-    background-position: center clamp(6rem, 10vw, 12rem);
-    position: relative;
+  flex: 1;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  background: url("../img/genesis_background.svg") no-repeat;
+  background-size: min(1200px, 100%);
+  background-position: center clamp(6rem, 10vw, 12rem);
+  position: relative;
+  min-height: 0; /* позволяет занять оставшееся пространство и не выталкивать футер */
 }
 
-
 .back-button {
-    position: absolute;
-    width: 56px;
-    height: 40px;
-    background: transparent;
-    margin-bottom: 1.5rem;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    padding: 0;
+  position: absolute;
+  width: 56px;
+  height: 40px;
+  background: transparent;
+  margin-bottom: 1.5rem;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
 }
 
 .back-button img {
-    width: 28px;
-    height: 100%;
+  width: 28px;
+  height: 100%;
 }
 
 .back-arrow {
-    width: 18px;
-    height: 7px;
-    transform: rotate(180deg);
+  width: 18px;
+  height: 7px;
+  transform: rotate(180deg);
 }
-
 
 .genesis-main {
-    padding: clamp(2rem, 6vw, 7.375rem) clamp(1rem, 6vw, 8.063rem) clamp(3rem, 8vw, 24rem);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    gap: clamp(1rem, 2.5vw, 2rem);
+  padding: clamp(2rem, 6vw, 7.375rem) clamp(1rem, 6vw, 8.063rem)
+    clamp(3rem, 8vw, 24rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: clamp(1rem, 2.5vw, 2rem);
 }
 
-
 .genesis-heading {
-    font-size: clamp(1.5rem, 3vw, 2.5rem);
-    color: #533B34;
-    font-weight: 600;
-    text-align: center;
-    margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  color: #533b34;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
 }
 
 .genesis-buttons {
-    display: flex;
-    width: 100%;
-    justify-content: space-between;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
 }
 
 .genesis-button {
-    --btn-radius: clamp(1rem, 3vw, 2.375rem); /* 38px на десктопе */
-    --btn-pad-y: clamp(1rem, 5vw, 3.5rem); /* 56px на десктопе */
-    --btn-pad-x: clamp(0.75rem, 2.5vw, 1.375rem); /* 22px на десктопе */
-    --btn-font: clamp(1rem, 1.6vw, 1.438rem); /* 23px на десктопе */
+  --btn-radius: clamp(1rem, 3vw, 2.375rem); /* 38px на десктопе */
+  --btn-pad-y: clamp(1rem, 5vw, 3.5rem); /* 56px на десктопе */
+  --btn-pad-x: clamp(0.75rem, 2.5vw, 1.375rem); /* 22px на десктопе */
+  --btn-font: clamp(1rem, 1.6vw, 1.438rem); /* 23px на десктопе */
 
-    color: #FFFFFF;
-    font-size: var(--btn-font);
-    text-align: center;
-    padding: var(--btn-pad-y) var(--btn-pad-x);
-    border-radius: var(--btn-radius);
-    max-width: 245px;
-    line-height: normal;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: 4.375rem;
-    transition: box-shadow .3s ease, transform .15s ease;
-    text-decoration: none;
-    will-change: transform;
-    flex: 1 1 0; /* растягиваются равномерно */
-    min-width: 200px; /* не сжимаются слишком сильно */
-    width: 100%;
-
+  color: #ffffff;
+  font-size: var(--btn-font);
+  text-align: center;
+  padding: var(--btn-pad-y) var(--btn-pad-x);
+  border-radius: var(--btn-radius);
+  max-width: 245px;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4.375rem;
+  transition: box-shadow 0.3s ease, transform 0.15s ease;
+  text-decoration: none;
+  will-change: transform;
+  flex: 1 1 0; /* растягиваются равномерно */
+  min-width: 200px; /* не сжимаются слишком сильно */
+  width: 100%;
 }
 
 .genesis-button:hover {
-    box-shadow: 0 4px 14px rgba(0, 0, 0, .18);
-    transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  transform: translateY(-1px);
 }
 
 .genesis-button:active {
-    transform: translateY(0);
+  transform: translateY(0);
 }
-
 
 .genesis-button-1 {
-    background: #533B34FF;
-
+  background: #533b34ff;
 }
-
 
 .genesis-button-2 {
-    background: #d39b66;
-
+  background: #d39b66;
 }
 
-
 .genesis-button-3 {
-    background: #533B34;
-
+  background: #533b34;
 }
 
 @media (max-width: 1024px) {
-    .genesis-buttons {
-        flex-direction: column;
-        align-items: center;
-    }
+  .genesis-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
 
-    .genesis-content {
-        background-size: min(800px, 120%);
-        background-position: center;
-    }
+  .genesis-content {
+    background-size: min(800px, 120%);
+    background-position: center;
+  }
 }
 
 @media (max-width: 480px) {
-
-
-    .genesis-main {
-        padding: clamp(1.25rem, 6vw, 2rem) clamp(0.75rem, 4vw, 1rem) clamp(2rem, 10vw, 4rem);
-    }
+  .genesis-main {
+    padding: clamp(1.25rem, 6vw, 2rem) clamp(0.75rem, 4vw, 1rem)
+      clamp(2rem, 10vw, 4rem);
+  }
 }
 
 /* Пользователь предпочитает меньше анимации */
 @media (prefers-reduced-motion: reduce) {
-    .genesis-button {
-        transition: none;
-    }
+  .genesis-button {
+    transition: none;
+  }
 }

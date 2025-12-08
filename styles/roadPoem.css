@@ -1,5 +1,8 @@
 .main-content {
   padding: 0.75rem 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* тянем основное содержимое, чтобы футер был внизу */
 }
 
 .back-button {

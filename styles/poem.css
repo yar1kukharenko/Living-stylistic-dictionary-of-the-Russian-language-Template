@@ -2,126 +2,121 @@
 .container {
 }
 
-
 .poem-content {
-    padding: 1rem;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    background: url("../img/poem_background.png") no-repeat center;
-    background-size: cover;
-
-
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: url("../img/poem_background.png") no-repeat center;
+  background-size: cover;
+  min-height: 0; /* позволяет flex-контейнеру корректно сжиматься по высоте */
 }
 
 .back-button {
-    position: absolute;
-    width: 56px;
-    height: 40px;
-    background: transparent;
-    margin-bottom: 1.5rem;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    padding: 0;
+  position: absolute;
+  width: 56px;
+  height: 40px;
+  background: transparent;
+  margin-bottom: 1.5rem;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
 }
 
 .back-button img {
-    width: 28px;
-    height: 100%;
+  width: 28px;
+  height: 100%;
 }
 
 .back-arrow {
-    width: 18px;
-    height: 7px;
-    transform: rotate(180deg);
+  width: 18px;
+  height: 7px;
+  transform: rotate(180deg);
 }
 
 /* === LAYOUT === */
 .poem-layout {
-    display: grid;
-    grid-template-columns:1fr minmax(560px, 720px) 1fr;
-    align-items: center;
-    gap: 2rem;
+  display: grid;
+  grid-template-columns: 1fr minmax(560px, 720px) 1fr;
+  align-items: center;
+  gap: 2rem;
 }
 
 /* боковые колонки по центру высоты */
 .side-nav {
-    display: flex;
-    flex-direction: column;
-    gap: .75rem;
-    justify-self: start;
-    align-self: center;
-    height: 100%;
-    justify-content: space-between;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  justify-self: start;
+  align-self: center;
+  height: 100%;
+  justify-content: space-between;
 }
 
 .left-nav {
-    justify-self: start;
-    text-align: left;
+  justify-self: start;
+  text-align: left;
 }
 
 .right-nav {
-    justify-self: end;
-    text-align: right;
+  justify-self: end;
+  text-align: right;
 }
 
 .nav-link {
-    font-family: "Inter", Helvetica, sans-serif;
-    font-weight: 500;
-    font-size: clamp(18px, 1.95vw, 28px);
-    color: #1a1a1a;
-    text-decoration: none;
-    height: 100%;
-    display: grid;
-
+  font-family: "Inter", Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: clamp(18px, 1.95vw, 28px);
+  color: #1a1a1a;
+  text-decoration: none;
+  height: 100%;
+  display: grid;
 }
 
 .nav-link-text {
-    place-self: center;
+  place-self: center;
 }
 
 .nav-link:hover {
-    color: #6e462b;
-    text-decoration: underline;
+  color: #6e462b;
+  text-decoration: underline;
 }
 
 /* === CENTER === */
 .poem-main {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 4rem 2rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
 }
-
 
 /* заголовок */
 .poem-heading {
-    font-weight: 700;
-    font-size: 2.778vw;
-    text-align: center;
-    margin-bottom: 1.25rem;
-    color: #1a1a1a;
-    text-decoration: underline;
-    text-underline-offset: 10px;
-    text-decoration-thickness: 3px;
-
+  font-weight: 700;
+  font-size: 2.778vw;
+  text-align: center;
+  margin-bottom: 1.25rem;
+  color: #1a1a1a;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-decoration-thickness: 3px;
 }
 
 /* блок стихотворения */
 .poem-text-wrapper {
-    position: relative;
-    width: 100%;
-    max-width: 640px;
-    background: transparent; /* фон убираем — он за ромбом */
-    min-height: auto;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  background: transparent; /* фон убираем — он за ромбом */
+  min-height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* кастомный «ползунок» (визуально — тонкая дорожка справа) */
@@ -139,90 +134,90 @@
 
 /* сам текст */
 .poem-text {
-    width: 100%;
-    max-height: 54vh;
-    overflow: auto;
-    text-align: center;
-    scrollbar-width: thin;
+  width: 100%;
+  max-height: 54vh;
+  overflow: auto;
+  text-align: center;
+  scrollbar-width: thin;
 
-    scrollbar-color: #D39B66 transparent;
+  scrollbar-color: #d39b66 transparent;
 }
 
 .poem-text p {
-    font-size: 2.222vw;
-    line-height: 1.6;
-    margin: 0;
-    color: #1a1a1a;
-    display: block;
+  font-size: 2.222vw;
+  line-height: 1.6;
+  margin: 0;
+  color: #1a1a1a;
+  display: block;
 }
 
 .poem-text p.faded {
-    color: #BFB4AF;
+  color: #bfb4af;
 }
 
 .poem-text br {
-    display: block;
-    margin: .65rem 0;
-    content: "";
+  display: block;
+  margin: 0.65rem 0;
+  content: "";
 }
 
 /* webkit scrollbar */
 .poem-text::-webkit-scrollbar {
-    width: 8px;
+  width: 8px;
 }
 
 .poem-text::-webkit-scrollbar-track {
-    background: transparent;
+  background: transparent;
 }
 
 .poem-text::-webkit-scrollbar-thumb {
-    background: #D39B66;
-    border-radius: 10px;
+  background: #d39b66;
+  border-radius: 10px;
 }
 
 .poem-text::-webkit-scrollbar-thumb:hover {
-    background: #C88A55;
+  background: #c88a55;
 }
 
 /* === RESPONSIVE === */
 @media (max-width: 1023.98px) {
-    .poem-layout {
-        grid-template-columns:1fr auto 1fr;
-    }
+  .poem-layout {
+    grid-template-columns: 1fr auto 1fr;
+  }
 
-    .side-nav {
-        align-self: flex-start;
-    }
+  .side-nav {
+    align-self: flex-start;
+  }
 
-    .right-nav {
-        justify-self: flex-start;
-        text-align: left;
-    }
+  .right-nav {
+    justify-self: flex-start;
+    text-align: left;
+  }
 
-    .poem-main {
-        padding: 3rem 1.25rem;
-    }
+  .poem-main {
+    padding: 3rem 1.25rem;
+  }
 
-    .poem-main::before,
-    .poem-main::after {
-        width: min(120vmin, 820px);
-        height: min(120vmin, 820px);
-        inset: auto;
-        left: 50%;
-        transform: translateX(-50%) rotate(45deg);
-    }
+  .poem-main::before,
+  .poem-main::after {
+    width: min(120vmin, 820px);
+    height: min(120vmin, 820px);
+    inset: auto;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+  }
 
-    .poem-text {
-        max-height: 60vh;
-    }
+  .poem-text {
+    max-height: 60vh;
+  }
 }
 
 /* чуть крупнее типографика на десктопе */
 @media (min-width: 1280px) {
-    /*.poem-heading {*/
-    /*    font-size: 2.25rem;*/
-    /*}*/
-    /*.poem-text p {*/
-    /*    font-size: 1.125rem;*/
-    /*}*/
+  /*.poem-heading {*/
+  /*    font-size: 2.25rem;*/
+  /*}*/
+  /*.poem-text p {*/
+  /*    font-size: 1.125rem;*/
+  /*}*/
 }
